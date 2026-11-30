@@ -39,7 +39,6 @@ ul{margin:0;padding-inline-start:22px}
 .phone img{width:100%;height:auto;border-radius:14px;display:block}
 .shots figcaption{text-align:center;color:#aab3c2;font-size:.78rem;margin-top:10px}
 .steps{text-align:center;font-size:1.05rem;font-weight:600;color:#eef1f6;margin:14px 0 4px}
-.dlc{margin-top:6px;color:#aab3c2}.dlc b{color:#f5b301}
 .q{text-align:center;margin:18px 0 4px}.q b{display:block;margin-bottom:8px;color:#eef1f6}
 .badge{display:inline-block;margin:3px;padding:3px 12px;border:1px solid #f5b301;color:#f5b301;border-radius:999px;font-size:.85rem;font-weight:600}
 .q small{display:block;color:#8b95a7;margin-top:6px}
@@ -63,7 +62,6 @@ a{color:#f5b301}
 <p class="sub">متصفح ومشغل فيديو للأندرويد مع تحميل</p>
 <a class="btn" href="https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk" rel="noopener">⬇ تحميل Videoled (APK)</a>
 <div class="note">مجاني • أندرويد 8.0 أو أحدث • آخر نسخة دايماً</div>
-<div class="note dlc" id="dlc" hidden>عدد التنزيلات: <b id="dlcn"></b></div>
 </header>
 <main>
 <section>
@@ -122,13 +120,6 @@ var AB='https://abacus.jasoncameron.dev/hit/walidkishk-videoled/';
 function hit(k){try{fetch(AB+k,{keepalive:true,cache:'no-store'}).catch(function(){})}catch(e){}}
 try{if(!sessionStorage.getItem('vl_v')){sessionStorage.setItem('vl_v','1');hit('visits')}}catch(e){hit('visits')}
 document.querySelectorAll('a[href$="Videoled.apk"]').forEach(function(a){a.addEventListener('click',function(){hit('download-clicks')})});
-try{
-fetch('https://api.github.com/repos/walidkishk/videoled-updates/releases?per_page=100',{headers:{'Accept':'application/vnd.github+json'}})
-.then(function(r){if(!r.ok)throw 0;return r.json()})
-.then(function(rs){var n=0;rs.forEach(function(r){(r.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name))n+=a.download_count||0})});
-document.getElementById('dlcn').textContent=n.toLocaleString('ar-EG');document.getElementById('dlc').hidden=false})
-.catch(function(){});
-}catch(e){}
 })();
 </script>
 </body>
