@@ -29,8 +29,9 @@ h1{font-size:2.4rem;margin:16px 0 4px}
 section{background:#171c26;border-radius:16px;padding:20px 24px;margin:20px 0}
 h2{margin:0 0 8px;font-size:1.3rem;color:#f5b301}
 ul{margin:0;padding-inline-start:22px}
-.shots{display:flex;gap:10px;justify-content:center;align-items:flex-start;padding:8px 0}
+.shots{display:flex;gap:8px;justify-content:center;align-items:flex-start;padding:8px 0}
 .shots figure{margin:0;flex:1 1 0;min-width:0;max-width:210px}
+@media(max-width:480px){.phone{border-width:2px;padding:3px;border-radius:14px}.phone img{border-radius:10px}.phone:before{display:none}.shots figcaption{font-size:.68rem}}
 .phone{position:relative;background:#05070b;border:3px solid #3a4150;border-radius:20px;padding:5px;box-shadow:0 0 0 1px #000,0 10px 28px #000a,inset 0 0 0 1px #1d222c}
 .phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:26%;height:4px;border-radius:3px;background:#1b2029;z-index:2}
 .phone img{width:100%;height:auto;border-radius:14px;display:block}
@@ -62,6 +63,7 @@ a{color:#f5b301}
 <section>
 <h2>لقطات من التطبيق</h2>
 <div class="shots">
+<figure><div class="phone"><img src="shot4.jpg" alt="زر التنزيل على صفحة الفيديو في تطبيق Videoled" loading="lazy" width="628" height="1280"></div><figcaption>زر التنزيل على الفيديو</figcaption></figure>
 <figure><div class="phone"><img src="shot1.jpg" alt="الشاشة الرئيسية في تطبيق Videoled" loading="lazy" width="628" height="1280"></div><figcaption>الرئيسية</figcaption></figure>
 <figure><div class="phone"><img src="shot2.jpg" alt="شاشة التنزيلات الجارية في تطبيق Videoled" loading="lazy" width="628" height="1280"></div><figcaption>جاري التنزيل</figcaption></figure>
 <figure><div class="phone"><img src="shot3.jpg" alt="شاشة الفيديوهات التي تم تنزيلها في تطبيق Videoled" loading="lazy" width="630" height="1280"></div><figcaption>تم التنزيل</figcaption></figure>
