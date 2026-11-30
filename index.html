@@ -29,7 +29,18 @@ h1{font-size:2.4rem;margin:16px 0 4px}
 section{background:#171c26;border-radius:16px;padding:20px 24px;margin:20px 0}
 h2{margin:0 0 8px;font-size:1.3rem;color:#f5b301}
 ul{margin:0;padding-inline-start:22px}
-.shots{display:flex;gap:8px;justify-content:center}.shots figure{margin:0;flex:1 1 0;min-width:0;max-width:200px}.shots img{width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 4px 14px #0007}.shots figcaption{text-align:center;color:#aab3c2;font-size:.75rem;margin-top:6px}
+.shots{display:flex;gap:10px;justify-content:center;align-items:flex-start;padding:8px 0}
+.shots figure{margin:0;flex:1 1 0;min-width:0;max-width:210px}
+.phone{position:relative;background:#05070b;border:3px solid #3a4150;border-radius:20px;padding:5px;box-shadow:0 0 0 1px #000,0 10px 28px #000a,inset 0 0 0 1px #1d222c}
+.phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:26%;height:4px;border-radius:3px;background:#1b2029;z-index:2}
+.phone img{width:100%;height:auto;border-radius:14px;display:block}
+.shots figcaption{text-align:center;color:#aab3c2;font-size:.78rem;margin-top:10px}
+.q{text-align:center;margin:18px 0 4px}.q b{display:block;margin-bottom:8px;color:#eef1f6}
+.badge{display:inline-block;margin:3px;padding:3px 12px;border:1px solid #f5b301;color:#f5b301;border-radius:999px;font-size:.85rem;font-weight:600}
+.q small{display:block;color:#8b95a7;margin-top:6px}
+.btn2{display:block;width:max-content;max-width:100%;margin:20px auto 4px;padding:14px 34px;background:#f5b301;color:#1a1300;font-weight:700;font-size:1.1rem;border-radius:14px;text-decoration:none}
+.btn2:hover{background:#ffc928}
+@media(min-width:700px){.shots{gap:22px}}
 footer{text-align:center;color:#6f7a8c;font-size:.85rem;padding:24px 0}
 a{color:#f5b301}
 </style>
@@ -51,10 +62,12 @@ a{color:#f5b301}
 <section>
 <h2>لقطات من التطبيق</h2>
 <div class="shots">
-<figure><img src="shot1.jpg" alt="الشاشة الرئيسية في تطبيق Videoled" loading="lazy" width="628" height="1280"><figcaption>الرئيسية</figcaption></figure>
-<figure><img src="shot2.jpg" alt="شاشة التنزيلات الجارية في تطبيق Videoled" loading="lazy" width="628" height="1280"><figcaption>جاري التنزيل</figcaption></figure>
-<figure><img src="shot3.jpg" alt="شاشة الفيديوهات التي تم تنزيلها في تطبيق Videoled" loading="lazy" width="630" height="1280"><figcaption>تم التنزيل</figcaption></figure>
+<figure><div class="phone"><img src="shot1.jpg" alt="الشاشة الرئيسية في تطبيق Videoled" loading="lazy" width="628" height="1280"></div><figcaption>الرئيسية</figcaption></figure>
+<figure><div class="phone"><img src="shot2.jpg" alt="شاشة التنزيلات الجارية في تطبيق Videoled" loading="lazy" width="628" height="1280"></div><figcaption>جاري التنزيل</figcaption></figure>
+<figure><div class="phone"><img src="shot3.jpg" alt="شاشة الفيديوهات التي تم تنزيلها في تطبيق Videoled" loading="lazy" width="630" height="1280"></div><figcaption>تم التنزيل</figcaption></figure>
 </div>
+<div class="q"><b>اختار جودة التنزيل</b><span class="badge">الجودة الأصلية</span><span class="badge">1080p</span><span class="badge">720p</span><span class="badge">480p</span><span class="badge">360p</span><small>الجودات المتاحة بتختلف حسب الفيديو، وبتختار منها قبل التنزيل.</small></div>
+<a class="btn2" href="https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk" rel="noopener">⬇ تحميل Videoled (APK)</a>
 </section>
 <section>
 <h2>المميزات</h2>
