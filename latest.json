@@ -1,8 +1,8 @@
 {
-  "versionCode": 365,
-  "versionName": "10.344",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.344/Videoled.apk",
-  "sha256": "d038bed75697996a432d31f48cbbabbdac070f9b93af750b811f4911f3e8f636",
+  "versionCode": 366,
+  "versionName": "10.345",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.345/Videoled.apk",
+  "sha256": "133504447ba10eb02d82ffd08dd034c178dca88b55a7c9150f8542679ce2e2f6",
   "size": 1403449,
-  "notes": "ضغطة على إشعار التحديث بتفتح شاشة التحديث مباشرة"
+  "notes": "تحسينات عامة وتثبيت الاستقرار"
 }
