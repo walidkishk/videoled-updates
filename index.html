@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Videoled | متصفح ومشغل فيديو للأندرويد مع تحميل</title>
-<meta name="description" content="Videoled تطبيق أندرويد: متصفح ومشغل فيديو مع تحميل الفيديوهات على الجهاز، علامات مرجعية، حساب سحابي يحفظ علاماتك وصورها. تنزيل مجاني.">
+<title>Videoled | برنامج تنزيل الفيديو كله للأندرويد</title>
+<meta name="description" content="Videoled برنامج تنزيل الفيديو كله للأندرويد: متصفح ومشغل فيديو مع تحميل الفيديوهات على الجهاز، علامات مرجعية، حساب سحابي يحفظ علاماتك وصورها. تنزيل مجاني.">
 <link rel="canonical" href="https://walidkishk.github.io/videoled-updates/">
 <link rel="icon" href="icon.png">
-<meta property="og:title" content="Videoled | متصفح ومشغل فيديو للأندرويد">
-<meta property="og:description" content="متصفح ومشغل فيديو مع تحميل، علامات مرجعية، وحساب سحابي. تنزيل مجاني لأندرويد.">
+<meta property="og:title" content="Videoled | برنامج تنزيل الفيديو كله للأندرويد">
+<meta property="og:description" content="برنامج تنزيل الفيديو كله: متصفح ومشغل فيديو مع تحميل، علامات مرجعية، وحساب سحابي. تنزيل مجاني لأندرويد.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://walidkishk.github.io/videoled-updates/">
 <meta property="og:image" content="https://walidkishk.github.io/videoled-updates/icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Videoled","operatingSystem":"Android 8.0+","applicationCategory":"MultimediaApplication","description":"متصفح ومشغل فيديو للأندرويد مع تحميل وعلامات مرجعية وحساب سحابي.","downloadUrl":"https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Videoled","operatingSystem":"Android 8.0+","applicationCategory":"MultimediaApplication","description":"برنامج تنزيل الفيديو كله للأندرويد: متصفح ومشغل فيديو مع تحميل وعلامات مرجعية وحساب سحابي.","downloadUrl":"https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <style>
 *{box-sizing:border-box}
@@ -43,6 +43,11 @@ ul{margin:0;padding-inline-start:22px}
 .btn2{display:block;width:max-content;max-width:100%;margin:20px auto 4px;padding:14px 34px;background:#f5b301;color:#1a1300;font-weight:700;font-size:1.1rem;border-radius:14px;text-decoration:none}
 .btn2:hover{background:#ffc928}
 @media(min-width:700px){.shots{gap:22px}}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 10px 40px #000}
+.lb button{position:absolute;top:14px;inset-inline-start:14px;width:44px;height:44px;border-radius:50%;border:1px solid #f5b301;background:#171c26;color:#f5b301;font-size:1.6rem;line-height:1;cursor:pointer}
+.phone img{cursor:zoom-in}
 footer{text-align:center;color:#6f7a8c;font-size:.85rem;padding:24px 0}
 a{color:#f5b301}
 </style>
@@ -59,7 +64,7 @@ a{color:#f5b301}
 <main>
 <section>
 <h2>إيه هو Videoled؟</h2>
-<p>Videoled تطبيق للأندرويد بيجمع متصفح ومشغل فيديو وتحميل في مكان واحد. تتصفح، تحفظ اللي يعجبك، وتشغله من جهازك.</p>
+<p>Videoled هو برنامج تنزيل الفيديو كله للأندرويد. بيجمع متصفح ومشغل فيديو وتحميل في مكان واحد. تتصفح، تحفظ اللي يعجبك، وتشغله من جهازك.</p>
 </section>
 <section>
 <h2>لقطات من التطبيق</h2>
@@ -94,5 +99,18 @@ a{color:#f5b301}
 </main>
 <footer>Videoled &copy; 2026</footer>
 </div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة"><button id="lbx" type="button" aria-label="إغلاق">&times;</button><img id="lbi" alt=""></div>
+<script>
+(function(){
+var lb=document.getElementById('lb'),im=document.getElementById('lbi'),open=false;
+function show(src,alt){im.src=src;im.alt=alt||'';lb.classList.add('on');open=true;try{history.pushState({lb:1},'')}catch(e){}}
+function hide(fromPop){if(!open)return;lb.classList.remove('on');open=false;im.removeAttribute('src');if(!fromPop){try{if(history.state&&history.state.lb)history.back()}catch(e){}}}
+document.querySelectorAll('.phone img').forEach(function(i){i.addEventListener('click',function(){show(i.currentSrc||i.src,i.alt)})});
+lb.addEventListener('click',function(e){if(e.target!==im)hide(false)});
+document.getElementById('lbx').addEventListener('click',function(e){e.stopPropagation();hide(false)});
+window.addEventListener('popstate',function(){hide(true)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')hide(false)});
+})();
+</script>
 </body>
 </html>
