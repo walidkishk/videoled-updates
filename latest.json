@@ -1,8 +1,8 @@
 {
-  "versionCode": 362,
-  "versionName": "10.341",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.341/Videoled.apk",
-  "sha256": "7f646cea163afa8107747676d7736a7d951e02a5bd955daa2838d7dd88280df8",
+  "versionCode": 364,
+  "versionName": "10.343",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.343/Videoled.apk",
+  "sha256": "32b1473db18e778ebd3546fea2814b3e3f2c55b50f74c827d5b6c57459f76afe",
   "size": 1403449,
-  "notes": "نسخة تجريبية لاختبار التحديث من جوه التطبيق"
+  "notes": "نقطة حمرا على الإعدادات لما ينزل تحديث، وتحسين فحص التحديثات"
 }
