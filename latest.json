@@ -1,8 +1,8 @@
 {
-  "versionCode": 377,
-  "versionName": "10.356",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.356/Videoled.apk",
-  "sha256": "0be3b929d22d0ef0c39256a85dc160d636efb24c0fb77f3f00e1f1f3989af543",
+  "versionCode": 378,
+  "versionName": "10.357",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.357/Videoled.apk",
+  "sha256": "333f5667aa6cb82272f24f2b1eb1ce69abf18e2634e3d96478fb94b7fcdc7300",
   "size": 793323,
-  "notes": "إصلاح: طلب إذن الإشعارات عشان إشعار التحديث يظهر، وفحص التحديث أسرع."
+  "notes": "التصفح: الموقع يبدأ تحت الشريط العلوي وينتهي فوق السفلي، وبيعدي من تحتهم وانت بتسكرول، وشريط الحالة بلون الموقع."
 }
