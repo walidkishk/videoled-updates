@@ -1,8 +1,8 @@
 {
-  "versionCode": 422,
-  "versionName": "10.401",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.401/Videoled.apk",
-  "sha256": "fd8c8ceb5f0801f541c22aab8b4e04fc5abcf61efbbbf54c2a17f38da45b74dd",
+  "versionCode": 423,
+  "versionName": "10.402",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.402/Videoled.apk",
+  "sha256": "a57c7febb32cd07c97ddbe1d4057d4ffcd7e9ac4e755e97b4252dce8c30db677",
   "size": 809707,
-  "notes": "مشاركة رابط من أي تطبيق (يوتيوب، انستجرام...) إلى Videoled تفتح قائمة الجودة"
+  "notes": "تغيير اسم تبويب مواقعي الى الزيارات"
 }
