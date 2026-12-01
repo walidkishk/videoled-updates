@@ -1,8 +1,8 @@
 {
-  "versionCode": 440,
-  "versionName": "10.419",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.419/Videoled.apk",
-  "sha256": "3e81eb971451d29e834bfa7a9010281038339d67c15c2d88fb1d677d1b24cbc1",
+  "versionCode": 441,
+  "versionName": "10.420",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.420/Videoled.apk",
+  "sha256": "2291347fdb8f4094a70393a7d2892cd172af3309e4cc58bdf8d6cf79f2a504a2",
   "size": 821779,
-  "notes": "كل بحث أو رابط بيتفتح في تبويب جديد + شريط التحميل الأصفر ملزوق تحت شريط الرابط"
+  "notes": "تبديل الصفحات والتبويبات: غطاء نظيف بخلفية التطبيق بدل ما صفحة قديمة تظهر لحظة"
 }
