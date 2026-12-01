@@ -1,8 +1,8 @@
 {
-  "versionCode": 419,
-  "versionName": "10.398",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.398/Videoled.apk",
-  "sha256": "a37bd4fe704b0b1d137578f14dda0e33309c630f9751ac2aa4f63ea6ff1c3949",
+  "versionCode": 420,
+  "versionName": "10.399",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.399/Videoled.apk",
+  "sha256": "c4dab17878898c259b917a5455848003e97326192ae19a09ce3c0ec82c9591c3",
   "size": 805611,
-  "notes": "Faster page and video loading"
+  "notes": "اصلاح الصفحة البيضاء او البنية بعد الرجوع للتطبيق: بتصحى المتصفح وتعيد تحميل الصفحة تلقائيا"
 }
