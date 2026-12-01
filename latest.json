@@ -1,8 +1,8 @@
 {
-  "versionCode": 415,
-  "versionName": "10.394",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.394/Videoled.apk",
-  "sha256": "428e78ba96a6fd70ea7b3b7ec02b5f518e1a9a9ef9418f9b72038e7ec37a4546",
-  "size": 801515,
-  "notes": "Paste widget: menu with quality choice, Download or Cancel"
+  "versionCode": 416,
+  "versionName": "10.395",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.395/Videoled.apk",
+  "sha256": "ea297dabb41045ce3e9cc66f1daf8215f73effdc7cef9bc85481ea13ad853355",
+  "size": 805611,
+  "notes": "Paste widget: YouTube fallbacks and clearer error"
 }
