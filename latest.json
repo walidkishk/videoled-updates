@@ -1,8 +1,8 @@
 {
-  "versionCode": 366,
-  "versionName": "10.345",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.345/Videoled.apk",
-  "sha256": "133504447ba10eb02d82ffd08dd034c178dca88b55a7c9150f8542679ce2e2f6",
-  "size": 1403449,
-  "notes": "تحسينات عامة وتثبيت الاستقرار"
+  "versionCode": 367,
+  "versionName": "10.346",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.346/Videoled.apk",
+  "sha256": "0aa3f7ac873fff65eab7525f75c2056a58796bf6036a2b97a6a0a6d85809b31f",
+  "size": 891493,
+  "notes": "تصميم جديد: Midnight Glass"
 }
