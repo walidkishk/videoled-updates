@@ -1,8 +1,8 @@
 {
-  "versionCode": 430,
-  "versionName": "10.409",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.409/Videoled.apk",
-  "sha256": "2c3b41c34db22f1fd7248fb572ccfde898f7c097078dd6e0f9872cdbb6572792",
-  "size": 817899,
-  "notes": "جودات يوتيوب: فحص أدق للينكات (بيتجاهل الصفحات المزيفة)، تفضيل العميل اللي بيشتغل، وطرق تحميل بديلة مع تشخيص أوضح للخطوة والخطأ"
+  "versionCode": 431,
+  "versionName": "10.410",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.410/Videoled.apk",
+  "sha256": "c9fb95d5e0c9279757d58b2cdb7382c3d3dc404af054c3f3c6d0454bf1bf8b18",
+  "size": 821995,
+  "notes": "جودات يوتيوب العالية بتتجاب دلوقتي عن طريق مشغّل يوتيوب نفسه جوه التطبيق (بيلتقط اللينكات الصالحة) + شالنا سطر التشخيص من نافذة الجودات ورسايل الخطأ بقت عربي بس"
 }
