@@ -1,8 +1,8 @@
 {
-  "versionCode": 424,
-  "versionName": "10.403",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.403/Videoled.apk",
-  "sha256": "75564b1caadf785bf8a42d69e8b2d17b05e5dc6f35b0d7579e75b72e162227e8",
+  "versionCode": 425,
+  "versionName": "10.404",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.404/Videoled.apk",
+  "sha256": "e3d9cf6714a93eaa4a23e7168bb728e9eb9bde1a577a0ce748fc3e20b5bfee31",
   "size": 809707,
-  "notes": "قائمة البحث بألوان التطبيق (زجاج داكن وحواف ذهبية)"
+  "notes": "إزالة المساحة الفارغة فوق عنوان التبويبات"
 }
