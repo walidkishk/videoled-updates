@@ -1,8 +1,8 @@
 {
-  "versionCode": 379,
-  "versionName": "10.358",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.358/Videoled.apk",
-  "sha256": "c228179abcb364ad3d66b75dbfe5908b2167b1d7c2f0138c179f79b99fcdf4d6",
+  "versionCode": 380,
+  "versionName": "10.359",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.359/Videoled.apk",
+  "sha256": "946adcb84fb792eea347be4e7741fce2109826ccd1b0c2320365454c5e1a4031",
   "size": 793323,
-  "notes": "تحديث التصميم: نافذة الإعدادات وكل النوافذ المنبثقة بنفس ألوان وتدرج التطبيق. الأيقونات كما هي."
+  "notes": "تحسين الشرائط أثناء التصفح: الصفحة تبدأ تحت الشريط العلوي وتنتهي فوق السفلي، المنطقة فوق الشريط بلون الموقع بشفافية خفيفة، وإزالة الخلفية خلف الشريط السفلي."
 }
