@@ -1,8 +1,8 @@
 {
-  "versionCode": 421,
-  "versionName": "10.400",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.400/Videoled.apk",
-  "sha256": "4a21d449c638f543ff2e263fe6b9fd876afde5e665c404d4e77f95ff60f9ee22",
-  "size": 805611,
-  "notes": "تحميل يوتيوب بجودة 720 و1080 بصوت (دمج بأداة أندرويد، بدون زيادة في الحجم)"
+  "versionCode": 422,
+  "versionName": "10.401",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.401/Videoled.apk",
+  "sha256": "fd8c8ceb5f0801f541c22aab8b4e04fc5abcf61efbbbf54c2a17f38da45b74dd",
+  "size": 809707,
+  "notes": "مشاركة رابط من أي تطبيق (يوتيوب، انستجرام...) إلى Videoled تفتح قائمة الجودة"
 }
