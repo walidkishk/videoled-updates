@@ -1,8 +1,8 @@
 {
-  "versionCode": 416,
-  "versionName": "10.395",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.395/Videoled.apk",
-  "sha256": "ea297dabb41045ce3e9cc66f1daf8215f73effdc7cef9bc85481ea13ad853355",
+  "versionCode": 417,
+  "versionName": "10.396",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.396/Videoled.apk",
+  "sha256": "914e7115950ce53092207a57af32623fb9b63dcec5986fd6d17eb81ec53b2c0c",
   "size": 805611,
-  "notes": "Paste widget: YouTube fallbacks and clearer error"
+  "notes": "Paste widget: Instagram fix, YouTube fallbacks, clearer errors"
 }
