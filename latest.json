@@ -1,8 +1,8 @@
 {
-  "versionCode": 435,
-  "versionName": "10.414",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.414/Videoled.apk",
-  "sha256": "5da3a436e1e167d595b44cf70a945166e318e2124354f0c6f482a28835e64105",
+  "versionCode": 436,
+  "versionName": "10.415",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.415/Videoled.apk",
+  "sha256": "ac05ae7f1b9c59230fb8c3fe1dc79f6a9dad842f1c200fa3e181461a465c576d",
   "size": 821995,
-  "notes": "تحميل الصوت من يوتيوب بياخد الصوت من ملف الـ360 (بدون إعادة ترميز) + القايمة بتعرض بس الجودة اللي بتشتغل"
+  "notes": "مشغّل صوت جوه التطبيق لملفات الصوت المحمّلة (عنوان، تقديم، ±10 ثواني) والفيديو زي ما هو"
 }
