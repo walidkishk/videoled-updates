@@ -1,8 +1,8 @@
 {
-  "versionCode": 428,
-  "versionName": "10.407",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.407/Videoled.apk",
-  "sha256": "e0bdffc588e3ad08fe1cafb560e0b4753f6047f4c7615ed451ef625977168370",
-  "size": 813803,
-  "notes": "تشخيص مؤقت: يعرض نتيجة كل عميل يوتيوب"
+  "versionCode": 429,
+  "versionName": "10.408",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.408/Videoled.apk",
+  "sha256": "5b36e0daf07a066d612264318d00690b3acb9c792bd5468f9fd93c845c8e8755",
+  "size": 817899,
+  "notes": "جودات يوتيوب: عملاء جدد (ويب وموبايل ومضمّن) وبث HLS كبديل، والتشخيص دلوقتي جوه نافذة الجودات"
 }
