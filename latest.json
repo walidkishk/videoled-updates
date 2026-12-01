@@ -1,8 +1,8 @@
 {
-  "versionCode": 372,
-  "versionName": "10.351",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.351/Videoled.apk",
-  "sha256": "9470d3cff82f19498498693cf71bd302766ace4c9fd79b11ffa47176398d912e",
-  "size": 789227,
-  "notes": "خانة اللصق مصغرة، شاشة بداية، تحميل فيسبوك وإكس وتيك توك، وإصلاح الحواف"
+  "versionCode": 373,
+  "versionName": "10.352",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.352/Videoled.apk",
+  "sha256": "ccc41602e09334642793906e4c2f8416bcb386af543c7782f8364574a114fe26",
+  "size": 793323,
+  "notes": "تصميم جديد: خانة اللصق عايمة من غير مربع وبتقف فوق الكيبورد، الشريط السفلي عايم فوق الصفحات، وضباب خفيف في الخلفية."
 }
