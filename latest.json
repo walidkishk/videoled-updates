@@ -1,8 +1,8 @@
 {
-  "versionCode": 383,
-  "versionName": "10.362",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.362/Videoled.apk",
-  "sha256": "d76c0dc944286ad71dcecb7559bcdb56c5190fb430f2f41cf47a7c2843d447fa",
+  "versionCode": 384,
+  "versionName": "10.363",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.363/Videoled.apk",
+  "sha256": "8a5719f9c18bafaf28cafed78c4e1efa8b6b56cab041e0ff7d34b260a5ab9608",
   "size": 793323,
-  "notes": "إصلاح الخلفية تحت الشريط السفلي أثناء التصفح."
+  "notes": "إزالة المنطقة الشفافة الملونة فوق الشريط العلوي أثناء التصفح."
 }
