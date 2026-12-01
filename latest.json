@@ -1,8 +1,8 @@
 {
-  "versionCode": 369,
-  "versionName": "10.348",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.348/Videoled.apk",
-  "sha256": "b372b7fb4b1c0fc651a66c12aab7468c1b67d3d7532f35a38fc4481ef19f1013",
+  "versionCode": 370,
+  "versionName": "10.349",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.349/Videoled.apk",
+  "sha256": "028fc989abe8fe260448082f58f924cd632c108ef5169f4f165765d777d1e426",
   "size": 785131,
-  "notes": "الشريطين بتدريج الخلفية، إصلاح صفحة العلامات، وألوان مطابقة للتصميم"
+  "notes": "إضافة خانة لصق الرابط لتحميل الفيديو أو الصوت"
 }
