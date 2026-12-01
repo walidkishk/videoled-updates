@@ -1,8 +1,8 @@
 {
-  "versionCode": 425,
-  "versionName": "10.404",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.404/Videoled.apk",
-  "sha256": "e3d9cf6714a93eaa4a23e7168bb728e9eb9bde1a577a0ce748fc3e20b5bfee31",
-  "size": 809707,
-  "notes": "إزالة المساحة الفارغة فوق عنوان التبويبات"
+  "versionCode": 426,
+  "versionName": "10.405",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.405/Videoled.apk",
+  "sha256": "77e9ce0504e86c02969e0ce34939aa301c4136f10030919b6b8b141c1cdd317f",
+  "size": 813803,
+  "notes": "اصلاح توقف تحميل يوتيوب من الويدجت (كل الجودات)"
 }
