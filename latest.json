@@ -1,8 +1,8 @@
 {
-  "versionCode": 427,
-  "versionName": "10.406",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.406/Videoled.apk",
-  "sha256": "481f7d11e1fcda52867b8d0fa84359c132a38102dfef750c49ff546ea7e0ce03",
+  "versionCode": 428,
+  "versionName": "10.407",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.407/Videoled.apk",
+  "sha256": "e0bdffc588e3ad08fe1cafb560e0b4753f6047f4c7615ed451ef625977168370",
   "size": 813803,
-  "notes": "اصلاح جودات يوتيوب 720/1080 والاقل من 360: اختيار رابط يعمل تلقائيا"
+  "notes": "تشخيص مؤقت: يعرض نتيجة كل عميل يوتيوب"
 }
