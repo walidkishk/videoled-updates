@@ -1,8 +1,8 @@
 {
-  "versionCode": 432,
-  "versionName": "10.411",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.411/Videoled.apk",
-  "sha256": "e35ffbacc7d7f5872a01f5ec5efc81347ef8a4d332c9be7dfdc1b3d1c94dd129",
+  "versionCode": 433,
+  "versionName": "10.412",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.412/Videoled.apk",
+  "sha256": "1b5231f888d8737e43db9c821dfd00edcc65109b7cae60c73aedb96f4f60ae41",
   "size": 821995,
-  "notes": "تشغيل أحسن للمشغّل المخفي + كود صغير في آخر رسالة الخطأ بيوضح فين المشكلة"
+  "notes": "لو تجهيز الجودات العالية فشل بيجرب تلقائي المشغّل المخفي + كود صغير في آخر رسالة الخطأ في كل الحالات"
 }
