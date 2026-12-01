@@ -1,8 +1,8 @@
 {
-  "versionCode": 418,
-  "versionName": "10.397",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.397/Videoled.apk",
-  "sha256": "7f5fe238938050c79b8768abfd5ad9fa28145825a42bdc1ec943528e6ee915bb",
+  "versionCode": 419,
+  "versionName": "10.398",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.398/Videoled.apk",
+  "sha256": "a37bd4fe704b0b1d137578f14dda0e33309c630f9751ac2aa4f63ea6ff1c3949",
   "size": 805611,
-  "notes": "Instagram reels fix in the paste widget"
+  "notes": "Faster page and video loading"
 }
