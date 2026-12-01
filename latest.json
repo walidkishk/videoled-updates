@@ -1,8 +1,8 @@
 {
-  "versionCode": 431,
-  "versionName": "10.410",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.410/Videoled.apk",
-  "sha256": "c9fb95d5e0c9279757d58b2cdb7382c3d3dc404af054c3f3c6d0454bf1bf8b18",
+  "versionCode": 432,
+  "versionName": "10.411",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.411/Videoled.apk",
+  "sha256": "e35ffbacc7d7f5872a01f5ec5efc81347ef8a4d332c9be7dfdc1b3d1c94dd129",
   "size": 821995,
-  "notes": "جودات يوتيوب العالية بتتجاب دلوقتي عن طريق مشغّل يوتيوب نفسه جوه التطبيق (بيلتقط اللينكات الصالحة) + شالنا سطر التشخيص من نافذة الجودات ورسايل الخطأ بقت عربي بس"
+  "notes": "تشغيل أحسن للمشغّل المخفي + كود صغير في آخر رسالة الخطأ بيوضح فين المشكلة"
 }
