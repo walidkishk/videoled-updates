@@ -1,8 +1,8 @@
 {
-  "versionCode": 433,
-  "versionName": "10.412",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.412/Videoled.apk",
-  "sha256": "1b5231f888d8737e43db9c821dfd00edcc65109b7cae60c73aedb96f4f60ae41",
+  "versionCode": 434,
+  "versionName": "10.413",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.413/Videoled.apk",
+  "sha256": "136c909408846e54cff50061743795232364018dd20a7ffef404d02eb1ef12fc",
   "size": 821995,
-  "notes": "لو تجهيز الجودات العالية فشل بيجرب تلقائي المشغّل المخفي + كود صغير في آخر رسالة الخطأ في كل الحالات"
+  "notes": "تحميل الصوت من يوتيوب بقى بياخد مسار الصوت الصحيح (أو يلتقطه من المشغّل المخفي) + كود صغير عند الفشل"
 }
