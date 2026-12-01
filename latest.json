@@ -1,8 +1,8 @@
 {
-  "versionCode": 429,
-  "versionName": "10.408",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.408/Videoled.apk",
-  "sha256": "5b36e0daf07a066d612264318d00690b3acb9c792bd5468f9fd93c845c8e8755",
+  "versionCode": 430,
+  "versionName": "10.409",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.409/Videoled.apk",
+  "sha256": "2c3b41c34db22f1fd7248fb572ccfde898f7c097078dd6e0f9872cdbb6572792",
   "size": 817899,
-  "notes": "جودات يوتيوب: عملاء جدد (ويب وموبايل ومضمّن) وبث HLS كبديل، والتشخيص دلوقتي جوه نافذة الجودات"
+  "notes": "جودات يوتيوب: فحص أدق للينكات (بيتجاهل الصفحات المزيفة)، تفضيل العميل اللي بيشتغل، وطرق تحميل بديلة مع تشخيص أوضح للخطوة والخطأ"
 }
