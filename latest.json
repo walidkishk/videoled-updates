@@ -1,8 +1,8 @@
 {
-  "versionCode": 385,
-  "versionName": "10.364",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.364/Videoled.apk",
-  "sha256": "709c991f9eaa2358c5600216e64e289594b2b36197e0008d558bb84bbe514a9b",
+  "versionCode": 386,
+  "versionName": "10.365",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.365/Videoled.apk",
+  "sha256": "a9d63e085caf957a5b157c39005c8efe4500fe3263f052eb8d625101467b22b3",
   "size": 793323,
-  "notes": "صفحة المفضلة بنفس خلفية وتدرج التطبيق."
+  "notes": "أثناء التصفح: ترويسة الموقع تبدأ تحت الشريط العلوي وتتحرك مع التمرير."
 }
