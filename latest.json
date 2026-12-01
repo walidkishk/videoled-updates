@@ -1,8 +1,8 @@
 {
-  "versionCode": 439,
-  "versionName": "10.418",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.418/Videoled.apk",
-  "sha256": "facc3924862620ccf4cfec3e26c57feaaed27970a584beebbd0a0e9065686a50",
+  "versionCode": 440,
+  "versionName": "10.419",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.419/Videoled.apk",
+  "sha256": "3e81eb971451d29e834bfa7a9010281038339d67c15c2d88fb1d677d1b24cbc1",
   "size": 821779,
-  "notes": "صفحة الموقع بقت بين الشريطين بالظبط من غير ما تعدي تحت أي شريط، والشريط الأصفر ملزوق تحت شريط الرابط"
+  "notes": "كل بحث أو رابط بيتفتح في تبويب جديد + شريط التحميل الأصفر ملزوق تحت شريط الرابط"
 }
