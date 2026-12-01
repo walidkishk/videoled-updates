@@ -1,8 +1,8 @@
 {
-  "versionCode": 420,
-  "versionName": "10.399",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.399/Videoled.apk",
-  "sha256": "c4dab17878898c259b917a5455848003e97326192ae19a09ce3c0ec82c9591c3",
+  "versionCode": 421,
+  "versionName": "10.400",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.400/Videoled.apk",
+  "sha256": "4a21d449c638f543ff2e263fe6b9fd876afde5e665c404d4e77f95ff60f9ee22",
   "size": 805611,
-  "notes": "اصلاح الصفحة البيضاء او البنية بعد الرجوع للتطبيق: بتصحى المتصفح وتعيد تحميل الصفحة تلقائيا"
+  "notes": "تحميل يوتيوب بجودة 720 و1080 بصوت (دمج بأداة أندرويد، بدون زيادة في الحجم)"
 }
