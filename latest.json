@@ -1,8 +1,8 @@
 {
-  "versionCode": 436,
-  "versionName": "10.415",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.415/Videoled.apk",
-  "sha256": "ac05ae7f1b9c59230fb8c3fe1dc79f6a9dad842f1c200fa3e181461a465c576d",
-  "size": 821995,
-  "notes": "مشغّل صوت جوه التطبيق لملفات الصوت المحمّلة (عنوان، تقديم، ±10 ثواني) والفيديو زي ما هو"
+  "versionCode": 437,
+  "versionName": "10.416",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.416/Videoled.apk",
+  "sha256": "3a6f96f5cab9bcc6187702ab165178e8e72b57f82015c268621427531c3a51c9",
+  "size": 821779,
+  "notes": "شريط تقدم أصفر رفيع وقت تحميل الصفحة + مسافة إضافية أسفل الصفحات عشان الشريط السفلي ما يغطيش آخرها"
 }
