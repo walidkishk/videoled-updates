@@ -1,8 +1,8 @@
 {
-  "versionCode": 437,
-  "versionName": "10.416",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.416/Videoled.apk",
-  "sha256": "3a6f96f5cab9bcc6187702ab165178e8e72b57f82015c268621427531c3a51c9",
+  "versionCode": 438,
+  "versionName": "10.417",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.417/Videoled.apk",
+  "sha256": "6c3e2764acdf024bd59b056bdb6c038df4d5b5dc378bbd00c599f1db6e189ed7",
   "size": 821779,
-  "notes": "شريط تقدم أصفر رفيع وقت تحميل الصفحة + مسافة إضافية أسفل الصفحات عشان الشريط السفلي ما يغطيش آخرها"
+  "notes": "شريط التحميل الأصفر بقى ملزوق تحت صف شريط الرابط مباشرة"
 }
