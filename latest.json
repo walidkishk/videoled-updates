@@ -1,8 +1,8 @@
 {
-  "versionCode": 375,
-  "versionName": "10.354",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.354/Videoled.apk",
-  "sha256": "d88b4097dcc398f1dffb547345ae3cc3da51fbe86554e84641c03c723b34aecf",
+  "versionCode": 376,
+  "versionName": "10.355",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.355/Videoled.apk",
+  "sha256": "5dfe9973cb2ba0b9a90d52067f949b64a3d06e727a5acbda0c2a092b6524b622",
   "size": 793323,
-  "notes": "تحديث: الصفحة بتظهر ورا شريط الحالة وتحت الشريط السفلي، الشرائط أغمق وأوضح، وإزالة الشريط المسطح تحت الشريط السفلي في الرئيسية."
+  "notes": "إصلاح التصفح: أزرار الشريط العلوي بجسم داكن واضح، والشريط السفلي زي النسخة السابقة. الرئيسية زي ما هي."
 }
