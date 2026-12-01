@@ -1,8 +1,8 @@
 {
-  "versionCode": 373,
-  "versionName": "10.352",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.352/Videoled.apk",
-  "sha256": "ccc41602e09334642793906e4c2f8416bcb386af543c7782f8364574a114fe26",
+  "versionCode": 374,
+  "versionName": "10.353",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.353/Videoled.apk",
+  "sha256": "3364e52d2ab11da79e9d40d792326624c2e43b0f495d4aa18ca177958c390821",
   "size": 793323,
-  "notes": "تصميم جديد: خانة اللصق عايمة من غير مربع وبتقف فوق الكيبورد، الشريط السفلي عايم فوق الصفحات، وضباب خفيف في الخلفية."
+  "notes": "تحديث: إزالة الضباب، ألوان خانة اللصق زي الشريط السفلي، والصفحة بتعدي من تحت الشريطين وانت بتتصفح."
 }
