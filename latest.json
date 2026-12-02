@@ -1,8 +1,8 @@
 {
-  "versionCode": 493,
-  "versionName": "12.39",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.39/Videoled.apk",
-  "sha256": "2e1317381fb7ba07e7c1a4d23d4890c0dddc0bc76787a93bb46d82d5ec6d44c7",
+  "versionCode": 494,
+  "versionName": "12.40",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.40/Videoled.apk",
+  "sha256": "05dc35d83ac0426bf0d790029447ed2a7c8a461d66456d6fa43469ee69677443",
   "size": 612782,
-  "notes": "اسم الملف بقى بيظهر كامل بخط أكبر في شاشة جاري التنزيل وشاشة التنزيلات (بيلف على كذا سطر من غير ما يتقطع). أزرار التحكم في كارت التنزيل نزلت تحت الاسم عشان الاسم ياخد عرض أوسع."
+  "notes": "تصميم جديد مدمج لكارت جاري التنزيل: شريط أصفر للتقدم لحد حرف الكارت، زر الإيقاف والاستئناف جوه الدايرة، النسبة في سطر السرعة، وزرار الموقع والإلغاء أكبر على الشمال."
 }
