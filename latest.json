@@ -1,8 +1,8 @@
 {
-  "versionCode": 490,
-  "versionName": "12.36",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.36/Videoled.apk",
-  "sha256": "13907e33a1c57ac7da306ec751a87229903a96a8cd852aff30f67560e18bc114",
+  "versionCode": 491,
+  "versionName": "12.37",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.37/Videoled.apk",
+  "sha256": "9ffa836d3271d597145ad09658fd373d78595313d51c33a998e4905d213ff19c",
   "size": 608686,
-  "notes": "خيار \"لقطة للصورة المصغرة\" في قائمة العلامة بقى بيجيب صورة الفيديو الأصلية (البوستر أو og:image) في الخلفية من غير ما يفتحلك العلامة، ويحطها صورة للعلامة."
+  "notes": "مستطيل أخذ اللقطة بقى بعرض الشاشة كلها وبارتفاع الفيديو (بيتحدد تلقائيا من الفيديو الموجود في الصفحة)، وكمان لقطة الصورة المصغرة بتتقص بنفس الشكل."
 }
