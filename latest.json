@@ -1,8 +1,1 @@
-{
-  "versionCode": 497,
-  "versionName": "12.43",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.43/Videoled.apk",
-  "sha256": "62863e247fdfc64849af304b842a8e08ec01b06ea3d230eb9595b2e62adbd7f8",
-  "size": 612782,
-  "notes": "زر الإيقاف والاستئناف بقى فوري: الواجهة بتتغير لحظة الضغط، والشغل التقيل (قطع الاتصال، الحفظ، انتظار الخيط القديم) بيتم في الخلفية من غير ما يعطل الشاشة."
-}
+{"versionCode": 498, "versionName": "12.44", "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.44/Videoled.apk", "sha256": "28216a59f1e028b84a0cb343a8c5fc45c2d16bfca65247096a786661f4d8a26b", "size": 612782, "notes": "إيقاف التنزيل أسرع واستجابة فورية، وتسريع التنزيل بمقاطع متوازية أكثر وذاكرة قراءة أكبر"}
