@@ -1,8 +1,8 @@
 {
-  "versionCode": 448,
-  "versionName": "11.4",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.4/Videoled.apk",
-  "sha256": "e860bd1edee2402f397afc44ba12da6aa06a46d19f2abb71507a7c95f7627a8c",
+  "versionCode": 449,
+  "versionName": "11.5",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.5/Videoled.apk",
+  "sha256": "5dab7b9b9a694c32ff7513c1a79f872e2b939266354704d322ed4eda2ed27de2",
   "size": 579955,
-  "notes": "إصلاح اللقطة السودا\nاللقطة بتاخد صورة الشاشة وانت بتحدد المكان بمستطيل"
+  "notes": "لقطة بضغطة طويلة على زر العلامات\nالمفضلة: تبديل بين عرض القائمة والشبكة"
 }
