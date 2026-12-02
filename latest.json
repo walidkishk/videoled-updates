@@ -1,8 +1,8 @@
 {
-  "versionCode": 446,
-  "versionName": "11.2",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.2/Videoled.apk",
-  "sha256": "d4dc8dc43deb084fb7e0d9d44c63d05cbcd62b92dfec85b08c2ea12f2fc1eeda",
-  "size": 575859,
-  "notes": "التابات بقت تظهر بأيقونة الموقع\nصفحة التحميل بالألوان النعناعي"
+  "versionCode": 447,
+  "versionName": "11.3",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.3/Videoled.apk",
+  "sha256": "a3ba708eee6e5587e68841ad1f4e8f0066b7b010593f814db81173d6d7e4d758",
+  "size": 579955,
+  "notes": "نقطة حمرا وإشعار لما ينزل تحديث جديد\nفحص التحديث كل ما تفتح التطبيق وكل ربع ساعة وهو مفتوح"
 }
