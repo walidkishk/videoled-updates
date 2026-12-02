@@ -1,8 +1,8 @@
 {
-  "versionCode": 495,
-  "versionName": "12.41",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.41/Videoled.apk",
-  "sha256": "18fa5abaccac0194391d4f18f8740ddcc14a74457bedd48d194d41cbfe834438",
+  "versionCode": 496,
+  "versionName": "12.42",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.42/Videoled.apk",
+  "sha256": "650da8c063ffc103abf2770fbd9b494f37493ee3916f41cfa25c219c74477798",
   "size": 612782,
-  "notes": "كارت التنزيل: سطر البيانات نزل تحت الاسم بمسافة أكبر، وزرار الموقع والإلغاء على الشمال بقوا بنفس الحجم بالظبط وفوق بعض على نفس الخط."
+  "notes": "كارت التنزيل بقى أقصر: المسافات الفاضية فوق وتحت اتشالت، والمحتوى ماسك الكارت، والشريط الأصفر على حرف الكارت من تحت."
 }
