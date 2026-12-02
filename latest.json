@@ -1,8 +1,8 @@
 {
-  "versionCode": 491,
-  "versionName": "12.37",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.37/Videoled.apk",
-  "sha256": "9ffa836d3271d597145ad09658fd373d78595313d51c33a998e4905d213ff19c",
-  "size": 608686,
-  "notes": "مستطيل أخذ اللقطة بقى بعرض الشاشة كلها وبارتفاع الفيديو (بيتحدد تلقائيا من الفيديو الموجود في الصفحة)، وكمان لقطة الصورة المصغرة بتتقص بنفس الشكل."
+  "versionCode": 492,
+  "versionName": "12.38",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.38/Videoled.apk",
+  "sha256": "1399672332b3e34628ff96fe6b6556b71cdd1d1c29ec9993e1b579994d8e4908",
+  "size": 612782,
+  "notes": "التنزيل بقى بيحفظ الفيديو بصيغته الأصلية زي ما السيرفر بيقدمه من غير أي تحويل تلقائي (mp4 يفضل mp4، webm يفضل webm، وبث m3u8 بيتحفظ بحاويته الأصلية). التحويل لـ mp4 بقى يدوي بس من قائمة التنزيلات."
 }
