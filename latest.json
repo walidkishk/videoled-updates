@@ -1,8 +1,8 @@
 {
-  "versionCode": 452,
-  "versionName": "11.8",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.8/Videoled.apk",
-  "sha256": "e068e3d9d7d34ab78e69a838544f51bc2536eb71ab3b663fa8a1ef6ef835a4cd",
-  "size": 579955,
-  "notes": "زر التوجه للموقع تحت زر الإلغاء في شاشة جاري التنزيل"
+  "versionCode": 453,
+  "versionName": "11.9",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.9/Videoled.apk",
+  "sha256": "334b9c9f5059ac9ca10ef369ced41dea6f08b625a1f0242ec235b8361ee183dd",
+  "size": 584051,
+  "notes": "إشعار منفصل لكل فيديو بيتنزل\nتنبيه موجود بالجودة على زر التنزيل وفي نافذة الجودة"
 }
