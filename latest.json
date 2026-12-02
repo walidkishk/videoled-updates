@@ -1,8 +1,8 @@
 {
- "versionCode": 477,
- "versionName": "12.23",
- "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.23/Videoled.apk",
- "sha256": "726219de58fd638adc07be4b7daf592bdde5ac73f0bb2e87d38fa18d7e1f8b1a",
+ "versionCode": 478,
+ "versionName": "12.24",
+ "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.24/Videoled.apk",
+ "sha256": "96a13ca29157be81ec2f85e288c334081eb9f227140788f22ff49cad0b8703e2",
  "size": 596339,
- "notes": "زر الساعة رجع للسجل في الرئيسية، وأيقونة البحث في الصفحة بتظهر داخل المواقع فقط. يتضمن الوضع الداكن/الفاتح الموحّد."
+ "notes": "الإعلانات والنوافذ المفروضة بتفتح في تاب جديد في الخلفية وانت بتفضل في صفحتك."
 }
