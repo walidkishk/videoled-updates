@@ -1,8 +1,8 @@
 {
-  "versionCode": 442,
-  "versionName": "10.421",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.421/Videoled.apk",
-  "sha256": "a2655ac257b8571c43d0cd4231f4709942a92e31d684c4186534dcce55412c30",
+  "versionCode": 443,
+  "versionName": "10.422",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v10.422/Videoled.apk",
+  "sha256": "d7fd2b1a579ef8bc35d761a13ff3a2f42fc33d3ee17cfec29b1d3a597d3b4988",
   "size": 821779,
-  "notes": "شريط التحميل الأصفر ملزوق تحت الشريط ومبقاش يعلق + شيلنا نص جاري التحديث"
+  "notes": "شيلنا شريط التحميل الأصفر خالص"
 }
