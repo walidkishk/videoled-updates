@@ -1,8 +1,8 @@
 {
- "versionCode": 482,
- "versionName": "12.28",
- "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.28/Videoled.apk",
- "sha256": "eeb9d697e37a9b1577900eaa1f012d12477516a6a2fdf0d85fb68c2ba303f750",
+ "versionCode": 483,
+ "versionName": "12.29",
+ "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.29/Videoled.apk",
+ "sha256": "be34d277a7a5d73e37af5e38e1d40466bda3acfc53a5b45687313ea9aa12544e",
  "size": 600494,
- "notes": "زر الترجمة بقى بيترجم الصفحة كاملة بمحرك جوجل جوه الصفحة نفسها من غير ما يطلعك منها، ولو مش متاح بيكمل بالمحرك التاني."
+ "notes": "الضغط المطول على النص بيحدده ويطلع قائمة فيها نسخ وتحديد الكل وبحث."
 }
