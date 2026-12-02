@@ -1,8 +1,8 @@
 {
-  "versionCode": 444,
-  "versionName": "11.0",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.0/Videoled.apk",
-  "sha256": "38e9ef9a59183a59db88c2c1e7a6c3ec031cf699b7e5dddc664a4a744cb97707",
+  "versionCode": 445,
+  "versionName": "11.1",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.1/Videoled.apk",
+  "sha256": "69408df70e7c316a81542f34381cae1507a2776cf0d6a9fb2d2b0dd60c613c87",
   "size": 575859,
-  "notes": "تصميم جديد بالكامل بشكل Bento Dark\nصفحة رئيسية وتبويبات جديدة وتحميل أسرع\nحسابات سحابية بإيميل وكلمة سر\nتحديث تلقائي في الخلفية مع إشعار"
+  "notes": "رسائل التطبيق بتظهر بس وانت فاتحه\nتحسينات عامة"
 }
