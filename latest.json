@@ -1,8 +1,8 @@
 {
- "versionCode": 480,
- "versionName": "12.26",
- "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.26/Videoled.apk",
- "sha256": "8baa95107a3c6187968eaf75ec3beb54775e1c9ae187285ccf34278baaff6ac2",
- "size": 596339,
- "notes": "النجمة بقت بتتبع الرابط الحالي: صفراء لو الصفحة محفوظة وفاضية لو لا، حتى مع التنقل جوه الموقع."
+ "versionCode": 481,
+ "versionName": "12.27",
+ "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.27/Videoled.apk",
+ "sha256": "0e26002ca395e4971fa6963bcd2eba4671d66e7218baf623221abac606b30495",
+ "size": 600435,
+ "notes": "ترجمة أسرع (ذاكرة مؤقتة وتوازي أكبر) وكشف تلقائي للغة الصفحة مرة واحدة ثم الترجمة للغة اللي اخترتها."
 }
