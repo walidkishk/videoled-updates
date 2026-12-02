@@ -1,8 +1,8 @@
 {
-  "versionCode": 494,
-  "versionName": "12.40",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.40/Videoled.apk",
-  "sha256": "05dc35d83ac0426bf0d790029447ed2a7c8a461d66456d6fa43469ee69677443",
+  "versionCode": 495,
+  "versionName": "12.41",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.41/Videoled.apk",
+  "sha256": "18fa5abaccac0194391d4f18f8740ddcc14a74457bedd48d194d41cbfe834438",
   "size": 612782,
-  "notes": "تصميم جديد مدمج لكارت جاري التنزيل: شريط أصفر للتقدم لحد حرف الكارت، زر الإيقاف والاستئناف جوه الدايرة، النسبة في سطر السرعة، وزرار الموقع والإلغاء أكبر على الشمال."
+  "notes": "كارت التنزيل: سطر البيانات نزل تحت الاسم بمسافة أكبر، وزرار الموقع والإلغاء على الشمال بقوا بنفس الحجم بالظبط وفوق بعض على نفس الخط."
 }
