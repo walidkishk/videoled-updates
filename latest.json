@@ -1,8 +1,8 @@
 {
- "versionCode": 483,
- "versionName": "12.29",
- "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.29/Videoled.apk",
- "sha256": "be34d277a7a5d73e37af5e38e1d40466bda3acfc53a5b45687313ea9aa12544e",
+ "versionCode": 484,
+ "versionName": "12.30",
+ "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.30/Videoled.apk",
+ "sha256": "ac969fa72307b68c959c863fb72055b6d7aef297a419f9452add9aebf7c956e5",
  "size": 600494,
- "notes": "الضغط المطول على النص بيحدده ويطلع قائمة فيها نسخ وتحديد الكل وبحث."
+ "notes": "الترجمة بقت بتتأكد إن محرك جوجل اشتغل فعلاً وبتظهر رسالة بالمحرك المستخدم، ولو ما اشتغلش بتكمل تلقائي بالمحرك الاحتياطي."
 }
