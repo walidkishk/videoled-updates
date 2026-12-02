@@ -1,1 +1,8 @@
-{"versionCode": 475, "versionName": "12.21", "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.21/Videoled.apk", "sha256": "d53a83f02b20c07def809e52f8295908bfd6238c86fdbeb18a521d73fd90dc5c", "size": 596339, "notes": "أيقونة الساعة في الشريط بقت بحث في الموقع"}
+{
+ "versionCode": 476,
+ "versionName": "12.22",
+ "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.22/Videoled.apk",
+ "sha256": "159bb167940e2b3664c0c3b93462bbf5bd171656e1c36f2ec753fb0c65f540ec",
+ "size": 596339,
+ "notes": "الوضع الداكن/الفاتح موحّد للتطبيق والمواقع من مفتاح واحد (الإعدادات أو قائمة الصفحة بجانب وضع الكمبيوتر). الصور والفيديو لا تتأثر."
+}
