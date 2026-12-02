@@ -1,8 +1,8 @@
 {
- "versionCode": 484,
- "versionName": "12.30",
- "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.30/Videoled.apk",
- "sha256": "ac969fa72307b68c959c863fb72055b6d7aef297a419f9452add9aebf7c956e5",
- "size": 600494,
- "notes": "الترجمة بقت بتتأكد إن محرك جوجل اشتغل فعلاً وبتظهر رسالة بالمحرك المستخدم، ولو ما اشتغلش بتكمل تلقائي بالمحرك الاحتياطي."
+ "versionCode": 485,
+ "versionName": "12.31",
+ "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.31/Videoled.apk",
+ "sha256": "28a4f8ea61d17e32085c834fc27776ef9036325304e259bd52d8538e9da4529d",
+ "size": 604590,
+ "notes": "زر الترجمة بيطلع شريط زي كروم: تمت ترجمة الصفحة من (اللغة المكتشفة) إلى لغتك مع زر تراجع، وترجمة جوجل بدفعات أسرع."
 }
