@@ -1,8 +1,8 @@
 {
-  "versionCode": 496,
-  "versionName": "12.42",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.42/Videoled.apk",
-  "sha256": "650da8c063ffc103abf2770fbd9b494f37493ee3916f41cfa25c219c74477798",
+  "versionCode": 497,
+  "versionName": "12.43",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.43/Videoled.apk",
+  "sha256": "62863e247fdfc64849af304b842a8e08ec01b06ea3d230eb9595b2e62adbd7f8",
   "size": 612782,
-  "notes": "كارت التنزيل بقى أقصر: المسافات الفاضية فوق وتحت اتشالت، والمحتوى ماسك الكارت، والشريط الأصفر على حرف الكارت من تحت."
+  "notes": "زر الإيقاف والاستئناف بقى فوري: الواجهة بتتغير لحظة الضغط، والشغل التقيل (قطع الاتصال، الحفظ، انتظار الخيط القديم) بيتم في الخلفية من غير ما يعطل الشاشة."
 }
