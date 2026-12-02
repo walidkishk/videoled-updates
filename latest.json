@@ -1,8 +1,8 @@
 {
-  "versionCode": 445,
-  "versionName": "11.1",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.1/Videoled.apk",
-  "sha256": "69408df70e7c316a81542f34381cae1507a2776cf0d6a9fb2d2b0dd60c613c87",
+  "versionCode": 446,
+  "versionName": "11.2",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.2/Videoled.apk",
+  "sha256": "d4dc8dc43deb084fb7e0d9d44c63d05cbcd62b92dfec85b08c2ea12f2fc1eeda",
   "size": 575859,
-  "notes": "رسائل التطبيق بتظهر بس وانت فاتحه\nتحسينات عامة"
+  "notes": "التابات بقت تظهر بأيقونة الموقع\nصفحة التحميل بالألوان النعناعي"
 }
