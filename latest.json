@@ -1,8 +1,8 @@
 {
-  "versionCode": 489,
-  "versionName": "12.35",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.35/Videoled.apk",
-  "sha256": "887e81a6d5150c47b06c1ea86180e579d9ad3243328d4d55c50c9b7f9cc8ab87",
+  "versionCode": 490,
+  "versionName": "12.36",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.36/Videoled.apk",
+  "sha256": "13907e33a1c57ac7da306ec751a87229903a96a8cd852aff30f67560e18bc114",
   "size": 608686,
-  "notes": "زر الترجمة بقى عليه إطار أصفر بيلف طول ما الترجمة شغالة، ومفيش أي رسائل على الشاشة أثناء الترجمة. اتصلح خطأ \"تم الرجوع\" في موقع جديد: أول ضغطة على أي موقع جديد بتترجم دايما."
+  "notes": "خيار \"لقطة للصورة المصغرة\" في قائمة العلامة بقى بيجيب صورة الفيديو الأصلية (البوستر أو og:image) في الخلفية من غير ما يفتحلك العلامة، ويحطها صورة للعلامة."
 }
