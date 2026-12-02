@@ -1,8 +1,8 @@
 {
- "versionCode": 476,
- "versionName": "12.22",
- "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.22/Videoled.apk",
- "sha256": "159bb167940e2b3664c0c3b93462bbf5bd171656e1c36f2ec753fb0c65f540ec",
+ "versionCode": 477,
+ "versionName": "12.23",
+ "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.23/Videoled.apk",
+ "sha256": "726219de58fd638adc07be4b7daf592bdde5ac73f0bb2e87d38fa18d7e1f8b1a",
  "size": 596339,
- "notes": "الوضع الداكن/الفاتح موحّد للتطبيق والمواقع من مفتاح واحد (الإعدادات أو قائمة الصفحة بجانب وضع الكمبيوتر). الصور والفيديو لا تتأثر."
+ "notes": "زر الساعة رجع للسجل في الرئيسية، وأيقونة البحث في الصفحة بتظهر داخل المواقع فقط. يتضمن الوضع الداكن/الفاتح الموحّد."
 }
