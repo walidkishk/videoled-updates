@@ -1,8 +1,8 @@
 {
-  "versionCode": 488,
-  "versionName": "12.34",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.34/Videoled.apk",
-  "sha256": "9da9407690016e7a2834b188c2c4c5b62fcfb966fe5e98c74e8e716c44b3a884",
+  "versionCode": 489,
+  "versionName": "12.35",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v12.35/Videoled.apk",
+  "sha256": "887e81a6d5150c47b06c1ea86180e579d9ad3243328d4d55c50c9b7f9cc8ab87",
   "size": 608686,
-  "notes": "ترجمة أقوى: سلسلة محركات (جوجل ثم بنج ثم ماي ميموري) بتتبدل تلقائيا لو واحد وقع. إضافة \"فحص الترجمة\" في قائمة الصفحة تعرض نتيجة كل محرك. إشعار الترجمة بيظهر مرة واحدة بس، ولو مفيش ترجمة بيظهر السبب."
+  "notes": "زر الترجمة بقى عليه إطار أصفر بيلف طول ما الترجمة شغالة، ومفيش أي رسائل على الشاشة أثناء الترجمة. اتصلح خطأ \"تم الرجوع\" في موقع جديد: أول ضغطة على أي موقع جديد بتترجم دايما."
 }
