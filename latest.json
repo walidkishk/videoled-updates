@@ -1,8 +1,8 @@
 {
-  "versionCode": 447,
-  "versionName": "11.3",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.3/Videoled.apk",
-  "sha256": "a3ba708eee6e5587e68841ad1f4e8f0066b7b010593f814db81173d6d7e4d758",
+  "versionCode": 448,
+  "versionName": "11.4",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.4/Videoled.apk",
+  "sha256": "e860bd1edee2402f397afc44ba12da6aa06a46d19f2abb71507a7c95f7627a8c",
   "size": 579955,
-  "notes": "نقطة حمرا وإشعار لما ينزل تحديث جديد\nفحص التحديث كل ما تفتح التطبيق وكل ربع ساعة وهو مفتوح"
+  "notes": "إصلاح اللقطة السودا\nاللقطة بتاخد صورة الشاشة وانت بتحدد المكان بمستطيل"
 }
