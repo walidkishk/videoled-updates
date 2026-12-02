@@ -1,8 +1,8 @@
 {
-  "versionCode": 449,
-  "versionName": "11.5",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.5/Videoled.apk",
-  "sha256": "5dab7b9b9a694c32ff7513c1a79f872e2b939266354704d322ed4eda2ed27de2",
+  "versionCode": 450,
+  "versionName": "11.6",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.6/Videoled.apk",
+  "sha256": "c05b234caf09a23a711cb608f3a3e56e927a4d0e8bf68d33afb505a6638853cb",
   "size": 579955,
-  "notes": "لقطة بضغطة طويلة على زر العلامات\nالمفضلة: تبديل بين عرض القائمة والشبكة"
+  "notes": "المفضلة بتفتكر تخطيط القائمة أو الشبكة اللي اخترته"
 }
