@@ -1,8 +1,8 @@
 {
-  "versionCode": 450,
-  "versionName": "11.6",
-  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.6/Videoled.apk",
-  "sha256": "c05b234caf09a23a711cb608f3a3e56e927a4d0e8bf68d33afb505a6638853cb",
+  "versionCode": 451,
+  "versionName": "11.7",
+  "apk": "https://github.com/walidkishk/videoled-updates/releases/download/v11.7/Videoled.apk",
+  "sha256": "86b96dc11236e2756ec62361917bcb76343713e995372896d461acda8ac636df",
   "size": 579955,
-  "notes": "المفضلة بتفتكر تخطيط القائمة أو الشبكة اللي اخترته"
+  "notes": "إصلاح التنزيل المتعدد: التنزيل التاني بيبدأ وبيعيد الاتصال لو وقف\nعرض حالة الاتصال تحت كل تنزيل"
 }
