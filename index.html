@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://walidkishk.github.io/videoled-updates/og-card-v4.png?v=5">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Videoled","operatingSystem":"Android 8.0+","applicationCategory":"MultimediaApplication","softwareVersion":"12.2","description":"برنامج تنزيل الفيديو كله للأندرويد: متصفح ومشغل فيديو مع تحميل وعلامات مرجعية وحساب سحابي.","downloadUrl":"https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Videoled","operatingSystem":"Android 8.0+","applicationCategory":"MultimediaApplication","softwareVersion":"12.58","description":"برنامج تنزيل الفيديو كله للأندرويد: متصفح ومشغل فيديو مع تحميل وعلامات مرجعية وحساب سحابي.","downloadUrl":"https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <style>
 *{box-sizing:border-box}
@@ -66,7 +66,7 @@ a{color:#7CF5C2}
 <h1>Videoled</h1>
 <p class="sub">متصفح ومشغل فيديو للأندرويد مع تحميل</p>
 <a class="btn" href="https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk" rel="noopener">⬇ تحميل Videoled (APK)</a>
-<div class="note">مجاني • أندرويد 8.0 أو أحدث • الإصدار 12.2 • آخر نسخة دايماً</div>
+<div class="note">مجاني • أندرويد 8.0 أو أحدث • الإصدار <span id="ver">12.58</span> • آخر نسخة دايماً</div>
 </header>
 <main>
 <section>
@@ -137,5 +137,5 @@ try{if(!sessionStorage.getItem('vl_v')){sessionStorage.setItem('vl_v','1');hit('
 document.querySelectorAll('a[href$="Videoled.apk"]').forEach(function(a){a.addEventListener('click',function(){hit('download-clicks')})});
 })();
 </script>
-</body>
+<script>fetch('https://raw.githubusercontent.com/walidkishk/videoled-updates/main/latest.json?t='+Date.now()).then(function(r){return r.json()}).then(function(j){if(j&&j.versionName)document.getElementById('ver').textContent=j.versionName}).catch(function(){})</script></body>
 </html>
