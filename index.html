@@ -43,6 +43,7 @@ h1{font-size:2.4rem;margin:16px 0 4px}
 .btn{display:inline-block;margin:28px 0 8px;padding:16px 40px;background:#7CF5C2;color:#0A0B10;font-weight:700;font-size:1.25rem;border-radius:14px;text-decoration:none}
 .btn:hover{background:#A6FAD8}
 .note{color:#9AA0B8;font-size:.9rem}
+.stats{display:none;margin-top:6px;color:#9AA0B8;font-size:.82rem}.stats b{color:#7CF5C2;font-weight:700}
 section{background:#122219;border:1px solid #1E3529;border-radius:20px;padding:20px 24px;margin:20px 0}
 h2{margin:0 0 8px;font-size:1.3rem;color:#7CF5C2}
 ul{margin:0;padding-inline-start:22px}
@@ -78,6 +79,7 @@ h3{font-size:16px;margin:18px 0 4px;color:#7CF5C2}
 <p class="sub">تنزيل الفيديو وتحميل الفيديو للأندرويد: متصفح ومشغل فيديو مع تحميل</p>
 <a class="btn" href="https://github.com/walidkishk/videoled-updates/releases/latest/download/Videoled.apk" rel="noopener">⬇ تحميل Videoled (APK)</a>
 <div class="note">مجاني • أندرويد 6.0 أو أحدث • الإصدار <span id="ver">13.03</span> • آخر نسخة دايماً</div>
+<div class="stats" id="stats"><span id="stD" style="display:none">⬇ <b id="nD"></b> تنزيل</span><span id="stSep" style="display:none"> • </span><span id="stV" style="display:none">👁 <b id="nV"></b> زيارة</span></div>
 </header>
 <main>
 <section>
@@ -174,6 +176,18 @@ var AB='https://abacus.jasoncameron.dev/hit/walidkishk-videoled/';
 function hit(k){try{fetch(AB+k,{keepalive:true,cache:'no-store'}).catch(function(){})}catch(e){}}
 try{if(!sessionStorage.getItem('vl_v')){sessionStorage.setItem('vl_v','1');hit('visits')}}catch(e){hit('visits')}
 document.querySelectorAll('a[href$="Videoled.apk"]').forEach(function(a){a.addEventListener('click',function(){hit('download-clicks')})});
+})();
+</script>
+<script>
+(function(){
+function fmt(n){try{return n.toLocaleString('en-US')}catch(e){return String(n)}}
+function show(id,n){if(!(n>=0))return;document.getElementById('n'+id).textContent=fmt(n);document.getElementById('st'+id).style.display='';document.getElementById('stats').style.display='block';var d=document.getElementById('stD').style.display,v=document.getElementById('stV').style.display;document.getElementById('stSep').style.display=(d===''&&v==='')?'':'none'}
+setTimeout(function(){
+fetch('https://abacus.jasoncameron.dev/get/walidkishk-videoled/visits',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&typeof j.value==='number')show('V',j.value)}).catch(function(){});
+try{var c=sessionStorage.getItem('vl_dl');if(c)show('D',+c)}catch(e){}
+var tot=0;function pg(p){return fetch('https://api.github.com/repos/walidkishk/videoled-updates/releases?per_page=100&page='+p).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){if(!Array.isArray(a))throw 0;a.forEach(function(x){(x.assets||[]).forEach(function(s){tot+=s.download_count||0})});if(a.length===100&&p<5)return pg(p+1)})}
+pg(1).then(function(){show('D',tot);try{sessionStorage.setItem('vl_dl',tot)}catch(e){}}).catch(function(){});
+},1200);
 })();
 </script>
 <script>fetch('https://raw.githubusercontent.com/walidkishk/videoled-updates/main/latest.json?t='+Date.now()).then(function(r){return r.json()}).then(function(j){if(j&&j.versionName)document.getElementById('ver').textContent=j.versionName}).catch(function(){})</script></body>
